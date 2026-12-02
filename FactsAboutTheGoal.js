@@ -10,7 +10,16 @@ function openPage(){
 	window.open("https://education.nationalgeographic.org/resource/deforestation/", "_blank");
 }
 
-
+function Question1() {
+	document.getElementById("question-text").innerHTML = "Biodiversity is collective term for the huge array of living organisms including humans. What does Biodiversity mean?";
+	document.getElementById("question-link").href = "https://teagasc.ie/news--events/daily/what-is-biodiversity-and-how-can-we-help/";
+	document.getElementById("question-link").innerHTML = "What is biodiversity and how can we help?";
+	document.getElementById("image").src = "images/biodiversity .png";
+	document.getElementById("answer1-label").innerHTML = "The total number of animals living in a particular forest.";
+	document.getElementById("answer2-label").innerHTML = "The balance between temperature, rainfall and atmospheric conditions.";
+	document.getElementById("answer3-label").innerHTML = "The number of natural resources available for human consumption.";
+	document.getElementById("answer4-label").innerHTML = "The variety of living organisms, including species and ecosystem diversity.";
+}
 
 function Question2() {
 	document.getElementById("question-text").innerHTML = "Why is biodiversity important?";
