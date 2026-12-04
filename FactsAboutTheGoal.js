@@ -1,3 +1,4 @@
+// Used the window.open() to open external websites in a new tag by adding "_blank" --> 
 function openInformation(){
 	window.open("https://globalgoals.org/goals/15-life-on-land/", "_blank");
 }
@@ -10,7 +11,7 @@ function openPage(){
 	window.open("https://education.nationalgeographic.org/resource/deforestation/", "_blank");
 }
 
-
+//I created separate functions to display different quiz questions, images, answer options and relevant website links using getElementById(). 
 
 function Question1() {
 	document.getElementById("question-text").innerHTML = "1. Biodiversity is collective term for the huge array of living organisms including humans. What does Biodiversity mean?";
@@ -46,8 +47,10 @@ function Question3(){
 	document.getElementById("answer4-label").innerHTML = "Increasing the use of natural resources without limits.";
 }
 
+//Used a variable to keep the current question number. 
 let Question = 1;
 
+//Used the AnswerSubmit() function to check users' selected answers 
 function AnswerSubmit(){
 	
 	let answer1 = document.getElementById("answer1").checked;
@@ -112,6 +115,7 @@ function AnswerSubmit(){
 				
 }
 
+// Used openSubmit() function to collect users' information
 
 function openSubmit(){
 	let name = document.getElementById("YourName").value;
