@@ -1,3 +1,4 @@
+// Su Myat Noe Htet
 // Used the window.open() to open external websites in a new tag by adding "_blank" --> 
 function openInformation(){
 	window.open("https://globalgoals.org/goals/15-life-on-land/", "_blank");
