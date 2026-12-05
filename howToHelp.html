@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Life On Land</title>
+		<meta name="author" content="Oskar Zygula">
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="description" content="Quiz about being more sustainable to help the help life on land Sustainable Development Goal">
+		<meta name="keyword" content="Sustainable Development Goals, Life On Land, Global Goals, Sustainability">
+		<meta name="robots" content="noimageindex, noarchive">
+		
+		<!-- Bootstrap CSS -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+		<!-- Our stylesheet -->
+		<link rel="stylesheet" href="styles.css">		
+	</head>
+	<body class="how-to-help-body">
+		<div class="container">
+			<div class="navigation-bar">
+				<ul class="nav">
+				  <li class="nav-item">
+					<a class="nav-link" href="index.html">Home Page</a> 
+				  </li>
+				  <li class="nav-item">
+					<a class="nav-link active" aria-current="page" href="howToHelp.html">How To Help</a> <!-- the active class highlights the button. aria-current="page" tells screen readers that this button is selected --> 
+				  </li>
+				  <li class="nav-item">
+					<a class="nav-link" href="impacts.html">What Are The Impacts</a>
+				  </li>
+				  <li class="nav-item">
+					<a class="nav-link" href="FactsAboutTheGoal.html">Facts About The Goals</a>
+				  </li>
+				</ul>
+			</div>
+		</div>
+		
+		
+		<div class="container text-center headings">
+			<div class="row">
+				<h1>How You Can Help</h1>
+				<p>Helping The Life On Land goal requires us all to work together.</p>
+				<p>Take the quiz below to learn about how you can help improve Life On Land by caring for the environment and being more sustainable in your everyday life.</p>
+				<p>Each question has a link to a page or article with important information about sustainability and the environment. Read the page or article to get the answer.</p>
+			</div>
+		</div>
+		
+		
+		
+		<div class="container text-center" id="how-to-help-quiz">
+			<div class="row question-text">
+				<p id="question-number">Question 1</p>
+				<p id="question-text">Recycling is important to reduce how much waste ends up in landfills and pollutes the land.<br>According to this guide on recycling by mywaste.ie, In Ireland, What bin should be used to dispose of plastic waste?</p>
+				<a id="question-link" href="https://mywaste.ie/dispose-waste/at-home/three-bin-system/" target="_blank">https://mywaste.ie/dispose-waste/at-home/three-bin-system/</a>
+			</div>
+			<br>
+			<div class="row">
+				<div class="col question-image-div">
+					<img id="question-image" class="question-image-div" alt="Large pile of junk and scrap" src="images/landfill_OZ.webp">
+				</div>
+				<div class="col answers">
+					<form name="quiz" class="form-field">
+						<!-- input tag is the radio button. If all the radio buttons have the same name then you will only be able to choose 1 -->
+						<input class="radio" name="radios" type="radio" id="answer1">
+						<!-- label tag is the text next to the button. The for attribute links the text to the button so that you can also click the text -->
+						<label id="answer-1-text" for="answer1">The recycling bin</label>
+						  
+						<input class="radio" name="radios" type="radio" id="answer2">
+						<label id="answer-2-text" for="answer2">The brown bin</label>
+						  
+						<input class="radio" name="radios" type="radio" id="answer3">
+						<label id="answer-3-text" for="answer3">The residual waste bin</label>
+						
+						<input class="radio" name="radios" type="radio" id="answer4">
+						<label id="answer-4-text" for="answer4">Any bin, It does not matter</label>
+						
+						<!-- If there is an issues with the form validation, like if the user doesn't select anything this span will show the error message -->
+						<span id="error-span"></span>
+						
+						
+						<!-- The onClick attribute will run the submitAnswer() function in the Javascript when the button is clicked -->
+						<button type="button" onClick="submitAnswer()" class="btn how-to-help-submit-button">Check Answer</button>
+					</form>
+				</div>
+			</div>
+		</div>
+		
+		<!-- This element is shown after you finish the quiz -->
+		<!-- It starts with the hide class and is shown after the quiz -->
+		<div class="container text-center hide" id="afterQuizElement">
+			<p>You finished the quiz!</p>
+			<button type="button" class="btn" onclick="restartQuiz()">Restart Quiz</button>
+		</div>
+		
+		
+		
+		<!-- The footer section contains attribution information for the images on the page -->
+		<footer id="how-to-help-footer">
+			<span class="footer-text">Question 1 image: <a href="https://www.publicdomainpictures.net/en/view-image.php?image=22055" target="_blank">https://www.publicdomainpictures.net/en/view-image.php?image=22055</a> Licenced under CC0 Public Domain</span> <!-- Setting the target to _blank makes the link open in a new tab to improve user experience -->
+			<br>
+			<span class="footer-text">Question 2 image: <a href="https://www.publicdomainpictures.net/en/view-image.php?image=48905" target="_blank">https://www.publicdomainpictures.net/en/view-image.php?image=48905</a> Licenced under CC0 Public Domain</span> 
+			<br>
+			<span class="footer-text">Question 3 image: <a href="https://www.publicdomainpictures.net/en/view-image.php?image=174982" target="_blank">https://www.publicdomainpictures.net/en/view-image.php?image=174982</a> Licenced under CC0 Public Domain</span> 
+			<br>
+			<span class="footer-text">Question 4 image: <a href="https://www.publicdomainpictures.net/en/view-image.php?image=12202" target="_blank">https://www.publicdomainpictures.net/en/view-image.php?image=12202</a> Licenced under CC0 Public Domain</span>
+		</footer>
+		
+		<!-- Link to our Javascript file. -->
+		<script src="javascript/howToHelp.js"></script>
+		
+		<!-- Bootstrap -->
+	    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+	</body>
+</html>
